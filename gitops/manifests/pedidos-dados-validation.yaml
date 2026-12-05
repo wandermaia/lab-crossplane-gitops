@@ -1,0 +1,12 @@
+apiVersion: plataforma.lab/v1alpha1
+kind: XArmazenamento
+metadata:
+  name: pedidos-dados-validation
+  namespace: time-backend
+  labels:
+    backstage.io/kubernetes-id: pedidos-dados-validation
+spec:
+  parametros:
+    prefixoNome: pedidos-dados-validation-wmsvalida
+    ambiente: dev
+    retencaoDias: 30
